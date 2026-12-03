@@ -45,8 +45,8 @@ Feature Encoding
      │                Directional Candidates
      │                         │
      ▼                         │
-Low-Frequency-Biased          │
-Context Construction          │
+Low-Frequency-Biased           │
+Context Construction           │
      │                         │
      └──────────────┬──────────┘
                     ▼
