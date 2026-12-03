@@ -304,11 +304,13 @@ Recall:        +2.67 pp
 
 ## Installation
 
+## Installation
+
 Clone this repository:
 
 ```bash
-git clone <your-repository-url>
-cd <your-repository-name>
+git clone https://github.com/Kirito-97/A-Directional-Edge-Search-and-Adaptive-Selection-Method-Guided-by-Low-Frequency-Biased-Context.git
+cd A-Directional-Edge-Search-and-Adaptive-Selection-Method-Guided-by-Low-Frequency-Biased-Context
 ```
 
 It is recommended to reproduce the experimental environment reported in the paper:
