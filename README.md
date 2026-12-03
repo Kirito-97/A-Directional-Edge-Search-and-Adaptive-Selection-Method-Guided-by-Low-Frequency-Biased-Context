@@ -346,21 +346,6 @@ To improve experimental reproducibility:
 - multiple random seeds were used to evaluate performance consistency;
 - the same experimental protocol was applied to baseline and enhanced models.
 
-## Citation
-
-If you find this work useful, please cite the paper:
-
-```bibtex
-@article{wang2026directional,
-  title={A Directional Edge Search and Adaptive Selection Method Guided by Low-Frequency-Biased Context for Accurate Underwater Fish Detection in Precision Aquaculture},
-  author={Wang, Yuting and Tang, Haonan and Zhang, Xiaojun and Qian, Qieqi and Sun, Yuya and Yang, Zijun and Li, Zhen and Gao, Yuliang and Zhang, Lifeng},
-  journal={Animals},
-  year={2026}
-}
-```
-
-> The bibliographic information above should be updated after the final volume, issue, article number, and DOI are assigned.
-
 ## Dataset Availability
 
 The Japanese rice fish dataset was established in our previous work and is currently used in ongoing research.
@@ -368,10 +353,6 @@ The Japanese rice fish dataset was established in our previous work and is curre
 Dataset availability and access information will be updated according to the data availability statement of the published paper.
 
 Fish4Knowledge is a publicly available underwater fish dataset. Users should follow the terms and access conditions of the original dataset provider.
-
-## Acknowledgments
-
-This work was supported by the Japan Science and Technology Agency through JST SPRING (Grant No. JPMJSP2154).
 
 ## License
 
