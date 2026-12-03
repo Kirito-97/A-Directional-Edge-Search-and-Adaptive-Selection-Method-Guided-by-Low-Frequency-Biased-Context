@@ -304,8 +304,6 @@ Recall:        +2.67 pp
 
 ## Installation
 
-## Installation
-
 Clone this repository:
 
 ```bash
